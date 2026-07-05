@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fruit Image Classifier</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="panel">
+        <h1>Fruit Image Classifier</h1>
+        <p>Upload a fruit photo and the model will predict the fruit category.</p>
+
+        <form id="upload-form">
+          <input id="file-input" type="file" accept="image/*" required />
+          <button type="submit">Classify</button>
+        </form>
+
+        <div id="preview" class="preview"></div>
+        <div id="results" class="results"></div>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
